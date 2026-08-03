@@ -1,0 +1,5 @@
+y
+# nunca versionar datos en claro
+*.xls
+*.csv
+data.json
